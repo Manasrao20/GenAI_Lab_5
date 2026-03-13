@@ -1,0 +1,5 @@
+{
+  "name": "LuminaStudy - AI Smart Planner",
+  "description": "An intelligent study management system that uses Gemini AI to generate personalized, day-by-day study schedules based on your subjects, exam dates, and available time.",
+  "requestFramePermissions": []
+}
